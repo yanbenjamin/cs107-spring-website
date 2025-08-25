@@ -1,0 +1,288 @@
+
+<html lang=en>
+
+
+<head>
+    <title>Ben's CS107 Lab</title>
+    <meta charset=utf-8>
+    <meta http-equiv=x-ua-compatible content="IE=edge">
+    <meta name=viewport content="width=device-width,initial-scale=1">
+
+    <link rel="shortcut icon" href="yuji1.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap"
+        
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/a17t@latest/dist/a17t.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/a17t@latest/dist/tailwind.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class=bg-neutral-000>
+    <section class="max-w-6xl mx-auto p-4 relative min-h-screen">
+        <div class="md:flex md:justify-center md:mt-12 relative">
+            <aside class="md:sticky md:top-0 self-start md:pt-8">
+                <nav class="flex justify-between w-full items-center md:block mb-12 md:mb-0" aria-label=navigation>
+                    <span class="flex justify-end md:w-full md:mb-12"><a href = "#main-page"><img class= "h-5 md:h-20" alt="Yuji logo"
+                        src="yuji1.jpg"></a> <!-- class="h-5 md:h-8"-->
+                    </span>
+                    <div
+                        class="text-right md:-mt-1">
+                        <div class=md:text-right>
+                            <ul class="-ml-2 md:ml-0 flex md:block">
+                                <li>
+                                    <div class="portal font-semibold ~positive text-critical-500">
+                                        <a href=#slides >
+                                        <span>Slides</span>
+                                        </a>
+                                    </div>
+                                    <br>
+                                </li>
+
+                                <li>
+                                    <div class="portal font-semibold ~urge text-info-500">
+                                        <a href=#mechanics >
+                                        <span>Info</span>
+                                        </a>
+                                    </div>
+                                    <br>
+                                </li>
+
+    
+                    
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+            </aside>
+            <div class="md:min-w-xl md:max-w-xl md:mx-16 md:pt-6">
+                <section id = "main-page">
+                    <div>
+                        <h3 class="inline heading font-bold md:text-4xl">
+                            CS107 Lab 👋
+                        </h3>
+                        <h3 class="inline heading font-bold opacity-50">
+                            <br><span style = "font-size: 24px">Ben Yan (bbyan@stanford.edu)</span>
+                        </h3>
+                    </div>
+                    <div class=mt-4>
+                        <span class="chip ~neutral !normal bg-neutral-100 mb-2 mr-2" style = "background-color: lavender; font-size: 14px">
+                            🌸 Spring 2025
+                        </span>
+                        <span class="chip ~neutral !normal bg-neutral-100 mb-2 mr-2" style = "background-color: lavender; font-size: 14px">🏫 200-107</span>
+                        <span class="chip ~neutral !normal bg-neutral-100 mb-2 mr-2" style = "background-color: lavender; font-size: 14px">🕰️ Friday 2:30 - 3:50 PM</span>
+                    </div>
+                </section>
+                <hr class="sep h-8">
+                <main>
+                    <section class=content>
+
+                        <p style = "margin-top: 0px; margin-bottom: 0px">Hello and welcome! This is my homepage for CS 107 lab slides, links to handouts & check-off forms, and resources on command-line debugging, Emacs, Valgrind, etc. If you have any questions, please feel free to reach out over email or Slack!</p>
+
+			<div style = "border: 4px; background-color: lavender">
+                        Note: This is an outdated webpage, please see <a href = "https://stanford.edu/~bbyan/cs107/index.html">this link</a> for the current version, thank you!!
+                        </div>
+
+			<!--<p>For the ☃️  Winter 2025 version, see <a href = "https://stanford.edu/~bbyan/cs107-win2025/" target = "_blank" rel="noopener noreferrer">this link</a>!</p>-->
+
+                        <h2 id="slides" style = "margin-top: 20px">Schedule</h2>
+                        
+                        <!-- Lab 1 -->
+                        <div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7">
+                            <div>
+                                <span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender">Lab  1</span>
+                            </div>
+                            <div class="col-span-3 md:col-span-6">
+                                <p><strong>🧮 Bits, Bytes, and Integers</strong> &mdash; Apr 11</p>
+                                <p>
+                                    <a href="https://docs.google.com/presentation/d/1tuQwNmYG06JA2Z_Ldc67KBBcZMF1FcqOdnli01Cmsq4/edit?usp=sharing" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer">Slides</a>
+                                   
+
+                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/lab1/" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer">Lab Handout</a>
+                                 
+                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/cgi-bin/lab1" class="chip ~critical m-2 ml-0" target="_blank" rel="noopener noreferrer">Check-Off Form</a>
+                                    
+                            <p>
+                                <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/resources/debugging.html" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer">GDB Debugging Guide</a>
+
+                                <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/resources/emacs.html" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer">Emacs Guide</a>
+                            </p>
+                            </div>
+
+                        </div>
+
+                        <!-- Lab 2 -->
+                        <div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7">
+                            <div>
+                                <span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender">Lab 2</span>
+                            </div>
+                            <div class="col-span-3 md:col-span-6">
+                                <p><strong>🧵 C Strings</strong> &mdash; Apr 19</p>
+                                <p>
+
+                                <a href="https://docs.google.com/presentation/d/1txJ2SrxdQKUMjJfPHye6_pwm6ptlZydU-tZIZ0VU3G8/edit?usp=sharing" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer">Slides</a>
+
+                                <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/lab2/" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer">Lab Handout</a>
+
+                                <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/cgi-bin/lab2" class="chip ~critical m-2 ml-0" target="_blank" rel="noopener noreferrer">Check-Off Form</a>
+
+                                <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/resources/valgrind.html" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer">Valgrind Guide</a>
+
+                                </p>
+                            </div>
+                         </div>
+                            
+                         <!-- Lab 3 -->
+                           <div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7">
+                                <div>
+                                    <span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender">Lab 3</span>
+                                </div>
+                                <div class="col-span-3 md:col-span-6">
+                                    <p><strong>👉 Pointers, Arrays, Heap</strong> &mdash; Apr 26</p>
+                                    <p>
+
+<a href="https://docs.google.com/presentation/d/18o6iDyVkNkIrcIz9M7fCG9fgT1B50B1ucdgABFnL4RM/edit?usp=sharing" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer">Slides</a>
+
+                                <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/lab3/" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer">Lab Handout</a>
+
+                                <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/cgi-bin/lab3" class="chip ~critical m-2 ml-0" target="_blank" rel="noopener noreferrer">Check-Off Form</a>
+
+                                <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/resources/gdb.html" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer">GDB Guide</a>
+
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Lab 4 --> 
+                            <div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7">
+                                 <div>
+                                <span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender    ">Lab 4</span>
+             
+                                 </div>
+                                 <div class="col-span-3 md:col-span-6">
+                                     <p><strong>🌠 Into the Void</strong> &mdash; May 2</p>
+                                     <p>
+                                     <a href="https://docs.google.com/presentation/d/1dNsi_bXh1p7Tw5PD158H1oEDiOo1tbSdcZ8fNeplffY/edit?usp=sharing" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer">Slides</a>
+
+
+                                         <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/lab4/" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer">Lab Handout</a>
+
+                                <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/cgi-bin/lab4" class="chip ~critical m-2 ml-0" target="_blank" rel="noopener noreferrer">Check-Off Form</a>
+
+                                    </p>
+                                 </div>
+                               </div>
+
+                        <!-- Lab 5 -->
+                        <div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7">
+                                  <div><span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender">Lab 5</span>
+
+                                  </div>
+                                  <div class="col-span-3 md:col-span-6">
+                                      <p><strong>⚙️  Assembly</strong> </p>
+                                      
+                                     <p>
+                                     <a href="https://docs.google.com/presentation/d/1FcdzO43OTSfujmtPmumE04_1uGC0zFJ52MQ4Im8GQyA/edit?usp=sharing" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer">Slides</a>
+
+
+                                         <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/lab5/" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer">Lab Handout</a>
+
+                                <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/cgi-bin/lab5" class="chip ~critical m-2 ml-0" target="_blank" rel="noopener noreferrer">Check-Off Form</a>
+
+                                    </p>
+                                  </div>
+                                </div>
+
+
+                <!-- Lab 6 -->
+              <div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7">
+                                  <div><span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender">Lab 6</span>
+
+                                  </div>
+                                  <div class="col-span-3 md:col-span-6">
+                                      <p><strong>📚 Runtime Stack</strong></p>
+                                      <p>
+
+                                     <a href="https://docs.google.com/presentation/d/1Z78OsPaxPAOnEfCONXkrYnj-6ltoxjD9i7DONdGj3Is/edit?usp=sharing" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer">Slides</a>
+
+
+                                         <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/lab6/" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer">Lab Handout</a>
+
+                                <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/cgi-bin/lab6" class="chip ~critical m-2 ml-0" target="_blank" rel="noopener noreferrer">Check-Off Form</a>
+
+                                    </p>
+
+                                </div>
+                           </div>
+                         
+
+               <!-- Lab 7 --> 
+<div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7">
+                                  <div><span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender">Lab 7</span></div>
+                                <div class="col-span-3 md:col-span-6">
+                                      <p><strong>🚞 Optimization & Ethics</strong></p>
+                                      <p>
+
+                                       <a href="https://docs.google.com/presentation/d/1iIAGer_Ek86ghRiJJZSN2C2VzrXYRl7oetIEeVaUriE/edit?usp=sharing" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer">Slides</a>
+
+
+                                         <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/lab7/" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer">Lab Handout</a>
+
+                                <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/cgi-bin/lab7" class="chip ~critical m-2 ml-0" target="_blank" rel="noopener noreferrer">Check-Off Form</a>
+
+                                      </p>
+                                </div>
+                            </div>
+
+
+               <!-- Final Review Session -->
+<div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7">
+                                  <div><span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender">Review</span></div>
+                                <div class="col-span-3 md:col-span-6">
+                                      <p><strong>🍀 Final Review Session</strong></p>
+                                      <p>
+
+                                       <a href="https://docs.google.com/presentation/d/1_tD-DZufNtadpNis8uvjH-cScIDUrIRfD4_HglagRH4/edit?usp=sharing" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer">Slides</a>
+
+
+                                         <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1256/exams/final.html" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer">Final Exam Page</a>
+
+                                      </p>
+                               </div>
+                            </div>
+
+                        <h2 id="mechanics" style = "margin-top: 20px">Lab Mechanics</h2>
+                        <p>Lab is graded on participation i.e. showing up and filling out an online check-off form as you work, with credit being awarded for a sincere effort as opposed to getting every detail correct. If you have any questions, please ask me during or right after lab!</p> 
+
+                        <p>For getting help in CS 107, please see the <a href = "https://cs107.stanford.edu" target="_blank" rel="noopener noreferrer">107 course website</a> for the office hours calendar and EdStem forum. My office hours are typically: </p>
+                        <ul>
+                            <li>Tuesdays, 7 - 9 PM, CODA Basement 🌃</li>
+                            <li>Wednesdays, 3 - 5 PM, CODA Basement 🌅</li>
+                            <li>Wednesdays, 7 - 9 PM, CODA Basement 🌃</li>
+                        </ul>
+                        <p>The hours may vary by week, and the calendar has the most up-to-date information. I'm also generally happy to stay after lab if I can help with anything!</p>
+
+                       <!-- <h2> id="feedback" style = "margin-tip: 20px">Feedback</h2>
+                        <p>Please feel free to submit anonymous feedback at the form below! </p>
+                        -->
+
+                        
+
+
+
+
+                    </section>
+                </main>
+                <hr class="sep h-16">
+            </div>
+        </div>
+    </section>
+</body>
+
+
+</html>
+
