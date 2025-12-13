@@ -76,14 +76,16 @@
     --color-urge-700: #5b21b6;
     --color-urge-800: #4c1d95;
     --color-urge-900: #240e44;
+
+    .cinema{
+        object-fit: cover;
+        height:150px; 
+        border-radius:10px;
+        margin-bottom: 5px;
+        margin-right: 5px;
+    }
 }
 
-.cinema{
-    object-fit: cover;
-    height:150px; 
-    border-radius:10px;
-    margin-bottom: 5px;
-    margin-right: 5px;
-}
+
 
 
