@@ -1,11 +1,11 @@
 <html lang=en>
 <head>
-    <title>Ben's CS107 Lab</title>
+    <title id = "meta-title"></title>
     <meta charset=utf-8>
     <meta http-equiv=x-ua-compatible content="IE=edge">
     <meta name=viewport content="width=device-width,initial-scale=1">
 
-    <link rel="shortcut icon" href="res/snorlax-image.jpg">
+    <link rel="shortcut icon" id = "webicon-image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
@@ -17,6 +17,11 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/a17t@latest/dist/tailwind.css">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="custom.css">
+
+    <!-- script files to load in the webpage -->
+    <script src = "section-info.js"></script>
+    <script src = "page-renderer.js"></script>
+
 </head>
 
 <body class=bg-neutral-000>
@@ -24,8 +29,8 @@
         <div class="md:flex md:justify-center md:mt-12 relative">
             <aside class="md:sticky md:top-0 self-start md:pt-8">
                 <nav class="flex justify-between w-full items-center md:block mb-12 md:mb-0" aria-label=navigation>
-                    <span class="flex justify-end md:w-full md:mb-12"><a href = "#main-page"><img class= "h-5 md:h-40" alt="Yuji logo"
-                        src="res/snorlax-image.jpg"></a> <!-- class="h-5 md:h-8"-->
+                    <span class="flex justify-end md:w-full md:mb-12"><a href = "#main-page"><img class= "h-5 md:h-40" alt="Website image"
+                        id = "website-image"></a> <!-- class="h-5 md:h-8"-->
                     </span>
                     <div
                         class="text-right md:-mt-1">
@@ -57,359 +62,30 @@
             <div class="md:min-w-xl md:max-w-xl md:mx-16 md:pt-6">
                 <section id = "main-page">
                     <div>
-                        <h3 class="inline heading font-bold md:text-4xl">
-                            CS107 Lab
-                        </h3>
+                        <h3 class="inline heading font-bold md:text-4xl" id = "course-title"></h3>
                         <h3 class="inline heading font-bold opacity-50">
-                            <br><span style = "font-size: 24px">Ben Yan (bbyan@stanford.edu)</span>
+                            <br><span style = "font-size: 24px" id = "sl-name"></span>
                         </h3>
                     </div>
-                    <div class=mt-4>
-                        <span class="chip ~neutral !normal bg-neutral-100 mb-2 mr-2" style = "background-color: lavender; box-shadow: 3px 3px #a78bfa; font-size: 14px">
-                            🌺 Spring 2026
-                        </span>
-                        <span class="chip ~neutral !normal bg-neutral-100 mb-2 mr-2" style="background-color: lavender; box-shadow: 3px 3px #a78bfa; font-size: 14px">🌲 Stanford University</span>
-                        <span class="chip ~neutral !normal bg-neutral-100 mb-2 mr-2" style="background-color: lavender; box-shadow: 3px 3px #a78bfa; font-size: 14px">🥦 Welcome to Enchanted Troccoli Forest!</span>
-
+                    <div class=mt-4 id = "title-cards">
                     </div>
                 </section>
                 <hr class="sep h-8">
+                
                 <main>
-                    <section class=content>
+                    <section class=content id = "my-schedule">
 
-                        <p style = "margin-top: 0px; margin-bottom: 0px">Hello and welcome! This is my homepage for <a href="https://cs106a.stanford.edu" target="_blank" rel="noopener noreferrer" style = "text-decoration: none; color: black;">CS107 </a> lab slides, links to handouts, and general lab resources. If you have any questions, please reach out! So incredibly excited to meet you all and for a beautiful quarter & learning journey in CS107.</p> 
-                        <p style = "margin-top: 10px; margin-bottom: 10px">My two lab times are listed below, though you're only required to attend one :)</p>
-
-                        <ul style = "margin-top: 10px">
-                            <li>Wednesday, 1:30 - 2:50 PM, Encina West Room 202 🏛️</li>
-                            <li>Thursday, 3:30 - 4:50 PM, Littlefield Room 104 🌳</li>
-                        </ul>
-
+                        <p style = "margin-top: 0px; margin-bottom: 0px" id = "opening-paragraph"></p>
                         <h2 id="slides" style = "margin-top: 20px">Schedule</h2>
-
-                        <!-- Lab 1 -->
-                        <div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7">
-                            <div>
-                                <span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender; box-shadow: 3px 3px #a78bfa">Lab 1</span>
-                            </div>
-                            <div class="col-span-3 md:col-span-6">
-                                <p><strong>👾 Bits Don't Byte: Integer Representation & Bitmasks</strong> &mdash; April 9-10</p>
-                                <p>
-                                    <a href="https://tinyurl.com/cs107-spr26-lab1" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px purple; text-decoration: none; font-size: 14px">Slides</a>
-
-                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/lab1/" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkslateblue; text-decoration: none; font-size: 14px">Lab Handout</a>
-                                
-                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/cgi-bin/lab1" class="chip ~critical m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkred; text-decoration: none; font-size: 14px">Check-Off Form</a>
-
-                                     <a href="https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2330aefb-4353-41f8-ad71-b42801710cd2" class="chip ~warning m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px orange; text-decoration: none; font-size: 14px">Recording (Peter's Lab!)</a>
-                
-                                    <br>
-
-                                     <a href="res/cs107_spring_notes_lab1.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Recap Notes</a>
-
-                                     <a href="res/cs107-ben-spring-section-syllabus.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Lab Syllabus</a>
-
-                                     <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/resources/debugging.html" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Debugging Guide</a>
-
-                                     <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/resources/emacs.html" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Emacs Guide</a>
-
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- Lab 2 -->
-                        <div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7" style = "opacity: 1;">
-                            <div>
-                                <span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender; box-shadow: 3px 3px #a78bfa">Lab 2</span>
-                            </div>
-                            <div class="col-span-3 md:col-span-6">
-                                <p><strong>🧶 C Strings: Don't forget the null-terminator!</strong> &mdash; April 16-17</p>
-                                <p>
-                                    <a href="https://tinyurl.com/cs107-spr26-lab2" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px purple; text-decoration: none; font-size: 14px">Slides</a>
- 
-                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/lab2/" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkslateblue; text-decoration: none; font-size: 14px">Lab Handout</a>
-                               
-                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/cgi-bin/lab2" class="chip ~critical m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkred; text-decoration: none; font-size: 14px">Check-Off Form</a>
-
-                                     <a href="https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=15c87579-5bf0-4def-9308-b42f00060629" class="chip ~warning m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px orange; text-decoration: none; font-size: 14px">Recording</a>
-                
-                                    <br>
-
-                                     <a href="res/cs107_spring26_notes_lab2.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Recap Notes</a>
-
-                                     <a href="res/cs107_spring26_strtok_worksheet.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">strtok Worksheet</a> 
-
-                                     <a href="res/cs107_spring26_strtok_worksheet_solution.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">strtok Solution</a>
-
-
-                                     <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/resources/valgrind.html" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Valgrind Guide</a>
-
-                                     <!--<a href="https://stanforddaily.com/category/thegrind/" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">🌲The Grind</a>-->
-                                </p>
-
-                            </div>
-                        </div>
-
-                        <!-- Lab 3 -->
-                        <div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7" style = "opacity: 1">
-                            <div>
-                                <span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender; box-shadow: 3px 3px #a78bfa">Lab 3</span>
-                            </div>
-                            <div class="col-span-3 md:col-span-6">
-                                <p><strong>👉 Pointer Fun with Spiderman, Arrays, and the Heap </strong> &mdash; April 23-24</p>
-                                <p>
-                                    <a href="https://tinyurl.com/cs107-spr26-lab3" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px purple; text-decoration: none; font-size: 14px">Slides</a>
-
-                                    <!--<a href="res/cs107_winter26_lab3.pdf" class="chip ~neutral m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px gray; text-decoration: gray; font-size: 14px">Slides (PDF)</a>-->
-
-                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/lab3/" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkslateblue; text-decoration: none; font-size: 14px">Lab Handout</a>
-
-                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/cgi-bin/lab3" class="chip ~critical m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkred; text-decoration: none; font-size: 14px">Check-Off Form</a>
-
-                                    <a href="https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=039ecef9-1ae6-45e6-8b79-b4360004b6e3" class="chip ~warning m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px orange; text-decoration: none; font-size: 14px">Recording</a>
-
-                                     <br>
-
-                                     <a href="res/cs107_spring26_notes_lab3.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Recap Notes</a>
-
-                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1264/resources/gdb.html" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">GDB Guide</a>
-
-                                     <a href="https://commons.wikimedia.org/wiki/File:Pointer_Fun_with_Binky_(C).ogv" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Pointer Fun (1999)</a> 
-
-                                      <!--<a href= "res/cs107_notes_malloc_story" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">A Malloc Story</a>
-                                </p>-->
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- Lab 4 -->
-                        <div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7" style = "opacity: 1">
-                            <div>
-                                <span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender; box-shadow: 3px 3px #a78bfa">Lab 4</span>
-                            </div>
-                            <div class="col-span-3 md:col-span-6">
-                                <p><strong>🌠 Generics: Hey now, you're a void star! </strong> &mdash; April 30 - May 1</p>
-                                <p>
-                                    <a href="https://tinyurl.com/cs107-spr26-lab4" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px purple; text-decoration: none; font-size: 14px">Slides</a>
-
-                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/lab4/" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkslateblue; text-decoration: none; font-size: 14px">Lab Handout</a>
-                                
-                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/cgi-bin/lab4" class="chip ~critical m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkred; text-decoration: none; font-size: 14px">Check-Off Form</a>
-
-                                    <a href="https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c2f0d823-754d-4719-a1fd-b43d0008b7e2" class="chip ~warning m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px orange; text-decoration: none; font-size: 14px">Recording</a>
-                
-                                    <br>
-
-                                     <a href="res/cs107_spring26_notes_lab4.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Recap Notes</a>
-
-                                     <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/exams/midterm.html#downloads" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Practice Midterms</a>
-
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- Midterm Prep -->
-                        <div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7" style = "opacity: 1">
-                            <div>
-                                <span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender; box-shadow: 3px 3px #a78bfa">Prep</span>
-                            </div>
-                            <div class="col-span-3 md:col-span-6">
-                                <p><strong>⭐ Midterm Review Session (JJK Perfect Preparation Arc)</strong> - May 1</p>
-
-                                <!--<p>Coming soon, stay tuned! :)</p>-->
-                                   
-                                <p>
-                                     <a href="https://tinyurl.com/cs107-spring26-midterm-review" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px purple; text-decoration: none; font-size: 14px">Slides</a>
-
-                                    <a href="res/cs107-spring26-ben-practice-problems.pdf" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkslateblue; text-decoration: none; font-size: 14px">Ben's Practice Problems</a>
-
-                                     <a href="https://tinyurl.com/cs107-spr26-midreview-video" class="chip ~warning m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px orange; text-decoration: none; font-size: 14px">Recording</a>
-
-                                      <a href="https://edstem.org/us/courses/97282/discussion/8025086" class="chip ~warning m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px orange; text-decoration: none; font-size: 14px">Extra Videos</a>
-
-                                     <br>
-
-                                     <a href= "res/cs107-spring26-ben-practice-solutions.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Practice Solutions</a>
-
-                                     <a href="https://cplayground.com/" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">C Playground</a>
-
-                                     
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- Lab 5 -->
-                        <div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7" style = "opacity: 1">
-                            <div>
-                                <span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender; box-shadow: 3px 3px #a78bfa">Lab 5</span>
-                            </div>
-                            <div class="col-span-3 md:col-span-6">
-                                <p><strong>🐣 C Multiverse: Assembly and Tracing Machine-Level Code </strong> &mdash; May 7-8</p>
-                                <p>
-                                    <a href="https://tinyurl.com/cs107-spring26-lab5" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px purple; text-decoration: none; font-size: 14px">Slides</a>
-
-                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/lab5/" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkslateblue; text-decoration: none; font-size: 14px">Lab Handout</a>
-                                
-                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/cgi-bin/lab5" class="chip ~critical m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkred; text-decoration: none; font-size: 14px">Check-Off Form</a>
-
-                                     <a href= "https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=98b82028-c361-48a6-89c5-b4450169fc39" class="chip ~warning m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px orange; text-decoration: none; font-size: 14px">Recording</a>
-                
-                                    <br>
-
-                                    <a href="res/cs107_spring26_notes_lab5.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Recap Notes</a>
-
-                                    <a href="https://web11.stanford.edu/class/archive/cs/cs107/cs107.1264/resources/x86-64-reference.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">x86-64 Reference</a>
-
-                                    
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- Lab 6 -->
-                        <div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7" style = "opacity: 1.0">
-                            <div>
-                                <span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender; box-shadow: 3px 3px #a78bfa">Lab 6</span>
-                            </div>
-                            <div class="col-span-3 md:col-span-6">
-                                <p><strong>📚 Runtime Stack, Hacking the Stack! (Smash Attack) </strong> &mdash; May 14-15</p>
-                                <p>
-                                    <a href="https://tinyurl.com/cs107-spring26-lab6" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px purple; text-decoration: none; font-size: 14px">Slides</a>
-
-                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/lab6/" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkslateblue; text-decoration: none; font-size: 14px">Lab Handout</a>
-                                
-                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/cgi-bin/lab6" class="chip ~critical m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkred; text-decoration: none; font-size: 14px">Check-Off Form</a>
-
-                                     <a href= "https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=5a9fed33-f4c5-4338-a0ae-b44b0002bed3" class="chip ~warning m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px orange; text-decoration: none; font-size: 14px">Recording</a>
-
-
-                
-                                    <br>
-
-                                     <a href="res/cs107_spring26_notes_lab6.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Recap Notes</a>
-
-
-                                      <a href="res/cs107_spring26_stacksmash_lab6.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Stack Worksheet + Solution</a>
-
-
-                                       <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/guide/x86-64.html" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">x86-64 Guide</a>
-
-                                      <!--<a href="res/cs107_stack_worksheet_lab6.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Stack Worksheet</a>
-
-                                       <a href="res/cs107_stack_worksheet_solutions_lab6.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Stack Solution</a>-->
-
-                                      <a href="https://stanforddaily.com/2025/11/16/queer-coded/" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">🌲 Humor</a>
-
-
-
-
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- Lab 7 -->
-                        <div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7" style = "opacity: 1">
-                            <div>
-                                <span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender; box-shadow: 3px 3px #a78bfa">Lab 7</span>
-                            </div>
-                            <div class="col-span-3 md:col-span-6">
-                                <p><strong>🚅 Optimization, Ethics, Heap Allocation, Parting Thoughts </strong> &mdash; June 4-5</p>
-                                <p>
-                                    <a href="https://tinyurl.com/cs107-spr26-lab7" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px purple; text-decoration: none; font-size: 14px">Slides</a>
-
-                                        <!--<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px purple; text-decoration: none; font-size: 14px">Slides</a>
-
-                                        <a href="res/cs107_winter26_lab7.pdf" class="chip ~neutral m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px gray; text-decoration: gray; font-size: 14px">Slides (PDF)</a>-->
-  
-                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/lab7/" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkslateblue; text-decoration: none; font-size: 14px">Lab Handout</a>
-                                
-                                    <a href="https://web.stanford.edu/class/archive/cs/cs107/cs107.1266/cgi-bin/lab7" class="chip ~critical m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkred; text-decoration: none; font-size: 14px">Check-Off Form</a>
-
-                                    <a href= "https://www.youtube.com/watch?v=q8ir8rVl2Z4&list=RDq8ir8rVl2Z4&start_radio=1" class="chip ~warning m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px orange; text-decoration: none; font-size: 14px">Recording (TBA!)</a>
-
-
-                
-                                    <br>
-
-                                     <a href="res/cs107_spring26_notes_lab7.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Lecture Recap</a>
-
-                                     
-                                      <a href="res/cs107_heap_allocator_debugging_guide.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">🐞 Allocator Debugging Guide</a>
-
-                                </p>
-                            </div>
-
-                        </div>
-
-                        <!-- Final Review Materials -->
-                        <div class="grid grid-flow-row-dense gap-5 grid-cols-4 md:grid-cols-7" style = "opacity: 0.4">
-                            <div>
-                                <span class="chip ~neutral !low bg-neutral-50" style = "background-color: lavender; box-shadow: 3px 3px #a78bfa">Prep</span>
-                            </div>
-                            <div class="col-span-3 md:col-span-6">
-                                <p><strong>🍀 Final Review Session (FreeRAM, Beyond Journey's End) </strong> &mdash; TBA</p>
-                                <p>
-                                     <a href="index.html" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px purple; text-decoration: none; font-size: 14px">Slides (TBA)</a>
-
-                                    <a href="index.html" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkslateblue; text-decoration: none; font-size: 14px">Ben's Final Practice</a>
-
-                                    <a href= "index.html" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Practice Solutions</a>
-
-                                     <a href="index.html" class="chip ~warning m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px orange; text-decoration: none; font-size: 14px">Recording</a>
-
-                                      <!--<a href="https://edstem.org/us/courses/97282/discussion/8025086" class="chip ~warning m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px orange; text-decoration: none; font-size: 14px">Extra Videos</a>-->
-
-                                     <!--<br>
-
-                                     <a href= "res/cs107-spring26-ben-practice-solutions.pdf" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">Practice Solutions</a>-->
-
-                                     <!--<a href="https://cplayground.com/" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: none; font-size: 14px">C Playground</a>-->
-
-                                     
-                                </p>
-                            </div>
-                        </div>
-
-                        <h2 id="mechanics" style = "margin-top: 20px">Lab Mechanics</h2>
-                        <p>Lab is graded on attendance and participation i.e. showing up and filling out an online check-off form as you work, with credit being awarded for a sincere effort as opposed to getting every detail correct. If you have any questions, please feel free to ask me!</p>
-                        
-                        <p>For getting help in CS107 generally, please see the <a href="https://cs107.stanford.edu" target="_blank" rel="noopener noreferrer" style = "text-decoration: none; color: darkblue;">course website</a> on the office hours mosaic each week and the EdStem forum.  My office hours are typically:</p>
-                        <ul>
-                            <li>Mondays, 2 - 4 PM, CoDa Basement ☀️</li>
-                            <li>Wednesdays (with my own former SL Diego!), 7 - 9 PM, CoDa Basement 🌙</li>
-                        </ul>
-                        <p>The hours may vary by week, so the calendar has the most up-to-date information :)</p>
-
-                        <h2 id="feedback" style = "margin-top: 20px">Feedback</h2>
-                        <p>Please feel free to submit anonymous feedback at this <a href="https://forms.gle/XCpSonD99dLtoMk99" target="_blank" rel = "noopener noreferrer" style = "text-decoration: none; color: darkblue">📥 form link</a>! I'm always looking for ways to improve as a TA, so this'll help me a lot: thank you so much in advance!</p>
-
-                        <h2 id="archive" style = "margin-top: 20px">Archived Pages</h2>
-                        <p style = "margin-bottom: 10px"> In case you're looking for the lab webpage for a previous quarter of CS107! :) </p> <!--Or perhaps even pointers to previous CS courses all together :) </p>-->
-                        <p style = "margin-top: 0px; margin-bottom: 0px">
-                            <a href="https://stanford.edu/~bbyan/cs107-win2025" class="chip ~info m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px darkslateblue; text-decoration: none; font-size: 14px">☃️ Winter 2025</a>
-
-                            <a href="https://stanford.edu/~bbyan/cs107-spr2025" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: gray; font-size: 14px">🌱 Spring 2025</a>
-
-                            <a href="https://stanford.edu/~bbyan/cs107-win2026" class="chip ~warning m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px orange; text-decoration: none; font-size: 14px">🏔️ Winter 2026</a>
-
-                            <!--<p>Or perhaps even pointers to other courses yay.</p>
-
-                            <p style = "margin-top: 0px; margin-bottom: 0px">-->
-                            
-                            <!--<a href="https://stanford.edu/~bbyan/cs106a" class="chip ~positive m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px green; text-decoration: gray; font-size: 14px">🌱 CS106A: Programming Methodology</a>
-
-                            <a href="https://stanford.edu/~bbyan/cs106b" class="chip ~urge m-2 ml-0" target="_blank" rel="noopener noreferrer" style = "box-shadow: 3px 3px purple; text-decoration: none; font-size: 14px">💾 CS106B: Programming Abstractions</a>-->
-                            
-                            <!--</p>-->
-                                
-                        </p>
 
                     </section>
                 </main>
+                
                 <hr class="sep h-6">
                 <footer>
                     <footer class="family-secondary support content">
-                        <p class=pb-2 style = "font-size:16px">
-                            © Ben Yan. Oh look, I'm twinning with Kevin Wang's stunning<a href="https://stanford.edu/~kevjwang/cs106b" target="_blank" rel="noopener noreferrer" style = "text-decoration: none; color: darkblue;"> section website here 💫.</a> </p>
+                        <p class=pb-2 style = "font-size:16px" id = "footer">
+                        </p>
                     </footer>
                 </footer>
             </div>
